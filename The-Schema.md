@@ -4,6 +4,7 @@
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
+`username` .| string .  |not null, unique
 -----------------------------------
 
 ## Photos
