@@ -1,4 +1,4 @@
-# Fliquor Schema
+# Database Schema
 
 ## Users
 Column Name | Data Type | Details
@@ -40,6 +40,9 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
+`user_id`   | integer   |not null
+`photo_id`  | integer   |not null
+`body`      | text      |not null
 -----------------------------------
 
 ## AlbumJoins
