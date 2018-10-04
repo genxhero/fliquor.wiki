@@ -1,8 +1,12 @@
 #Database Schema
 
 ##Users
+
 Column Name | Data Type | Details
 ------------|-----------|---------
+`id`        | integer   |
+-----------------------------------
+
 
 ##Photos
 Column Name | Data Type | Details
