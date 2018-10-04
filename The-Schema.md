@@ -1,36 +1,36 @@
-#Database Schema
+# Database Schema
 
-##Users
+## Users
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
 -----------------------------------
 
-##Photos
+## Photos
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
 -----------------------------------
 
-##Tags
+## Tags
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
 -----------------------------------
 
-##Comments
+## Comments
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   |not null
 -----------------------------------
 
-##AlbumJoins
+## AlbumJoins
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   | not null
 -----------------------------------
 
-##TagJoins
+## TagJoins
 Column Name | Data Type | Details
 ------------|-----------|---------
 `id`        | integer   | not null
