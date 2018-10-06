@@ -1,15 +1,24 @@
 # Frontend Routes
 
-* Home
-  * Navigation Bar (Main)
-  * Main Content Panels (Sub-Nav)
-    * All Activity - Blogs, photos, etc
-    * People 
-    * Groups
+* /root 
+  * Signup/Sign In form
+  * Attention-Grabbing splash
+* /home
+  * Navigation Bar - Position fixed
+     * You - links to people/currentUserId
+     * Explore - nav panel to Latest (/explore/ and Trending(photos/tags)
+     * Search Form links to /search
+     * Greeting to current user
+     * Sign Out button links to /session/delete
+     * Upload Button
   * Footer
    * Footer Navigation Bar
 
-* User Profile /people/userId
+* /Explore
+  * Main Content 
+    * Smattering of latest photos
+
+* /people/userId
   * Navigation Bar (Main)
   * Header Area
   * Main Content Panels 
@@ -18,4 +27,10 @@
     * Albums /photos
     * Favorites /photos
     * Galleries /photos
+
+* Search /search/
+  * header as the home page
+  * Gallery of matching photos
     
+* /photos/tags
+  *   /photos/tags/tag
