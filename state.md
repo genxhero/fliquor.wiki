@@ -8,7 +8,6 @@
           email: "GloriousFire@gmail.com",
           firstName: "Duke",
           lastName: "Flame",
-          passwordDIgest: "A randomly generated salty hash",
           sessionToken: "A bunch of ballyhoo"
         }
       2: {
@@ -17,7 +16,6 @@
           email: "msdiscord@gmail.com",
           firstName: "Richter",
           lastName: "Kriegenspiel",
-          passwordDIgest: "A string of nonsense",
           sessionToken: "indecipherable 64 bit bupkis"
         }
       }
