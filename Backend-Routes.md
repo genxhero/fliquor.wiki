@@ -14,6 +14,8 @@ New user form
 
 
 ### albums
+* GET /api/albums
+Album index page 
 * GET /api/albums/:id
 Album page containing photos linked with corresponding AlbumJoins
 * POST /api/albums
