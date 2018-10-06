@@ -5,4 +5,4 @@ Welcome to the wonderful world of Fliquor; a magical place where photographers c
 * [Sample State](state)
 * [Backend Routes](Backend-Routes)
 * [Frontend Routes](Frontend-Routes)
-* [MVP Checklist](placeholder)
+* [MVP Checklist](mvpchecklist)
