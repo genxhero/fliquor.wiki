@@ -60,3 +60,37 @@ Column Name | Data Type | Details
 `tag_id`    |integer | not null|
 `photo_id`  | integer | not null
 -----------------------------------
+
+## Associations
+### A User
+Has Many Photos
+Has Many Albums
+
+
+### A Photo
+Belongs to a User
+Has Many AlbumJoins
+Has Many TagJoins
+Has Many Tags through TagJoins
+Has Many Albums through Albumjoins
+Has Many Comments
+
+### An Album
+Belongs to a User
+Has many AlbumJoins
+Has many Photos through AlbumJoins
+
+### A Tag
+Has Many TagJoins
+Has Many photos through TagJoins
+
+### A Comment
+Belongs to a Photo
+
+### A TagJoin
+Belongs to a Tag
+Belongs to a Photo
+
+### An AlbumJoin
+Belongs to an Album
+Belongs to a Photo
