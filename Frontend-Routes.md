@@ -1,36 +1,41 @@
 # Frontend Routes
 
-* /root 
-  * Signup/Sign In form
-  * Attention-Grabbing splash
-* /home
-  * Navigation Bar - Position fixed
+*Main Header (Header)
+ * Navigation Bar (NavMain)
      * You - links to people/currentUserId
      * Explore - nav panel to Latest (/explore/ and Trending(photos/tags)
      * Search Form links to /search
      * Greeting to current user
      * Sign Out button links to /session/delete
      * Upload Button
-  * Footer
-   * Footer Navigation Bar
+  * Main B
+  * Footer (Footer)
+   * Footer Navigation Bar (FooterNav)
+
+* /root (Root)
+  * Signup/Sign In form
+  * Attention-Grabbing splash
+
+* /home (Home)
 
 * /Explore
   * Main Content 
-    * Smattering of latest photos
+    * PhotosIndex
 
 * /people/userId
-  * Navigation Bar (Main)
-  * Header Area
-  * Main Content Panels 
+  * Header Area (ProfileHeader)
+  * Main Content Panels (Panel)
     * About - /people
     * Photostream /photos
-    * Albums /photos
-    * Favorites /photos
-    * Galleries /photos
-
+    * Albums /photos (PhotosByAlbum)
+    * Favorites /photos (BONUS FEATURE)
+   
 * Search /search/
   * header as the home page
-  * Gallery of matching photos
-    
-* /photos/tags (Index page of links for every tag in the database)
-  *   /photos/tags/tag (Photos for an Individual Tag)
+  * Gallery of matching photos (PhotosByQuery) 
+
+* /photos/tags (TagsIndex)
+  *   /photos/tags/tag (PhotosByTag)
+
+* /photos/users/username (PhotosByUser)
+* /photos/users/username/albums (AlbumsByUser)
