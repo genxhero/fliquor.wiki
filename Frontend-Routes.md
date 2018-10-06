@@ -32,5 +32,5 @@
   * header as the home page
   * Gallery of matching photos
     
-* /photos/tags
-  *   /photos/tags/tag
+* /photos/tags (Index page of links for every tag in the database)
+  *   /photos/tags/tag (Photos for an Individual Tag)
