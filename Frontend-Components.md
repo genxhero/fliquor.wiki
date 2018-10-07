@@ -25,3 +25,6 @@
 
 * Comments
 * CommentsContainer
+
+*UploadPhoto
+*UploadPhotoContainer
