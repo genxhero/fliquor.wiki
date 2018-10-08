@@ -1,19 +1,21 @@
 # Frontend Routes
 
-* Home `/`
-  * Navigation Bar (Main)
-  * Main Content
-  * Footer
+## All Pages Load the Following
+* Navigation Bar (Main)
+* Main Content (Routes Below
+* Footer
    * Footer Navigation Bar
 
-* User Profile `/people/:user_id`
-  * Navigation Bar (Main)
-  * Header Area
-  * Main Content
-  * Footer 
+* Home `/`
+ * Welcome Screen, what the user sees if not logged in
+ * `/login`, '/signup'
 
-* Albums `/photos/:user_id/albums`
 * Photos Index `/explore`
+  * this is what the user sees if logged in already
+
+* User Profile `/people/:user_id`
+* Albums `/photos/:user_id/albums`
+
 * Tag Index `/photos/tags`
 * Photos by Tag `photos/tags/:tag_id`
 * Photo Show Page `photos/:user_id/:photo_id`
