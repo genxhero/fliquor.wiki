@@ -18,9 +18,10 @@
 * User Profile `/people/:user_id`
 * Albums `/photos/:user_id/albums`
 
-* Tag Index `/photos/tags`
+* Tag Index `/tags`
 * Photos by Tag `photos/tags/:tag_id`
-* Photo Show Page `photos/:user_id/:photo_id`
-* Upload New Photo `/photos/upload/`
 * Photos by Query `/search`
-* New Album `/photos/organize`
+* Photo Show Page `photos/:user_id/:photo_id`
+
+* Upload New Photo `/photos/upload/`
+* New Album `/albums/create`
