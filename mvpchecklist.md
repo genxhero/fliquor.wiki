@@ -10,9 +10,10 @@
 ## 4. Albums - (2 days)
   * Users can create albums
   * Photos can belong to multiple albums
-## 5. Comments -  (2 days)
+## 5. Comments -  (1 day)
   * Photos have comments on them
   * Users can post comments
-## 6. Tags - Tags enable easy searching (2 days)
+## 6. Tags - Tags enable easy searching (1 day)
   * Tags can be added to photos
   * Photos can be found by tag
+## 7 Styling - Up to 2 days
