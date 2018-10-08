@@ -2,13 +2,15 @@
 
 ## All Pages Load the Following
 * Navigation Bar (Main)
-* Main Content (Routes Below
+* Main Content 
 * Footer
    * Footer Navigation Bar
 
+
+## Main Content Routes
 * Home `/`
- * Welcome Screen, what the user sees if not logged in
- * `/login`, '/signup'
+  * Welcome Screen, what the user sees if not logged in
+  * `/login`, '/signup'
 
 * Photos Index `/explore`
   * this is what the user sees if logged in already
