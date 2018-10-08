@@ -7,16 +7,13 @@
           username: "FierySwagger",
           email: "GloriousFire@gmail.com",
           firstName: "Duke",
-          lastName: "Flame",
-          sessionToken: "A bunch of ballyhoo"
-        }
+          lastName: "Flame"        }
       2: {
           id: 2
           username: "masterslayer",
           email: "msdiscord@gmail.com",
           firstName: "Richter",
-          lastName: "Kriegenspiel",
-          sessionToken: "indecipherable 64 bit bupkis"
+          lastName: "Kriegenspiel"
         }
       }
     photos: {
