@@ -1,28 +1,28 @@
 # Backend Routes
 
 ## HTML
-  * GET /
+  * `GET /`
   Home page page for a logged-in user.
 
 ## API  Endpoints
 
 ### user
-* GET  /api/users/:id
+* GET  `/api/users/:id`
 User profile page with stats, albums, and photos
-* POST /api/users/
+* POST `/api/users/`
 New user form
 
 
 ### albums
-* GET /api/albums
+* GET `/api/albums`
 Album index page 
-* GET /api/albums/:id
+* GET `/api/albums/:id`
 Album page containing photos linked with corresponding AlbumJoins
-* POST /api/albums
+* POST `/api/albums`
 Create a new album
-* PATCH /api/albums/:id
+* PATCH `/api/albums/:id`
 Edit an album
-* DELETE /api/albums/:id
+* DELETE `/api/albums/:id`
 Delete an album
 
 ### session
@@ -33,26 +33,26 @@ Logout.
 
 ### photos
 
-* GET api/photos/
+* GET `/api/photos/`
 Index page, called "explore" on real Flickr
-* GET api/photos/:id
+* GET `api/photos/:id`
 Show page for a photo containing tags, albums, comments, and user info
-* POST api/photos/
+* POST `api/photos/`
 Create new photo
-* PATCH api/photos/:id
+* PATCH `api/photos/:id`
 Edit photo information
-* DELETE api/photos/:id
+* DELETE `api/photos/:id`
 Delete the designated photo
 
 
 ### comments - nested under photo
-* POST  /photos/:photoId/comments
+* POST  `/photos/:photo_id/comments`
 Add your very own comment to a photo
-* DELETE /comments/:id
+* DELETE `/comments/:id`
 Get rid of a comment entirely.
 
 ### tags - nested under photo
-* POST /photos/photoId/tags
+* POST `/photos/:photo_id/tags`
 Tag a photo
-* DELETE /photos/photoId/tags
+* DELETE `/photos/photo_id/tags`
 Remove a tag from a photo
