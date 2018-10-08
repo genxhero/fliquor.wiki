@@ -16,7 +16,7 @@
 * Photos Index `/explore`
 * Tag Index `/photos/tags`
 * Photos by Tag `photos/tags/:tag_id`
-
+* Photo Show Page `photos/:user_id/:photo_id`
 * Upload New Photo `/photos/upload/`
 * Photos by Query `/search`
 * New Album `/photos/organize`
