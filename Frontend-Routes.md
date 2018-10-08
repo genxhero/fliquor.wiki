@@ -1,24 +1,22 @@
 # Frontend Routes
 
-* Home
+* Home `/`
   * Navigation Bar (Main)
-  * Main Content Panels (Sub-Nav)
-    * All Activity - Blogs, photos, etc
-    * People 
-    * Groups
+  * Main Content
   * Footer
    * Footer Navigation Bar
 
-* User Profile /people/userId
+* User Profile `/people/:user_id`
   * Navigation Bar (Main)
   * Header Area
-  * Main Content Panels 
-    * About - /people
-    * Photostream /photos
-    * Albums /photos
-    * Favorites /photos
-    * Galleries /photos
+  * Main Content
+  * Footer 
 
- * Photos Page /explore
+* Albums `/photos/:user_id/albums`
+* Photos Index `/explore`
+* Tag Index `/photos/tags`
+* Photos by Tag `photos/tags/:tag_id`
 
- * Tag Index /tags
+* Upload New Photo `/photos/upload/`
+* Photos by Query `/search`
+* New Album `/photos/organize`
