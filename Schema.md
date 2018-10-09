@@ -4,12 +4,12 @@
 Column Name | Data Type | Details
 ------------|-----------|----------
 `id`        | integer   | not null
-`username`  | string    | not null, unique
-`email`     | string    | not null, unique
+`username`  | string    | not null, unique, indexed
+`email`     | string    | not null, unique, indexed
 `first_name`| string    | not null
 `last_name` | string    | not null
 `password_digest` | string| not null
-`session_token` | string | not null
+`session_token` | string | not null, indexed
 -----------------------------------
 
 ## Photos
