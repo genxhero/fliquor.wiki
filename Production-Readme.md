@@ -6,11 +6,22 @@ Fliquor is a social  app where users may upload photos to present to other users
 
 <link here>
 
-Technologies Used
+# Technologies Used
 
 The app is built using Ruby on Rails as a backend API with React on the frontend.  Additionally, images are stored on Amazon's s3 service.
 
-Feature 1: User Auth
+Of the challenges I faced along the way the one that sticks out the most is the styling.   Positioning and wayward padding can some times get in the way if one isn't careful. I overcame this by trial and error, learning how the various elements interacted with each other on the screen through total immersion. For future projects I will use my new knowledge of positioning to great effect:
+*   Everything should be wrapped in a div
+*   Make container items positioned relative, and your overlays positioned absolute.  
+*   Use React's event handlers rather than rely solely on css
+*   Do not re-use class names, and keep my stylesheet organized
+
+The communication between the front and back ends could also be rather tricky; whenever I changed a piece of code in one component I often had to change more code elsewhere in order to fix the resulting bugs.  What I found is that one should use the term "payload" in one's, and always make sure to never leave a debugger uncommented.  
+
+
+
+
+# Feature 1: User Auth
 
 When a user first enters the website, they are greeted by a sprawling splash screen with a big, inviting sign up button.
 
@@ -30,10 +41,40 @@ Upon signup or logged in, one is redirected to the home page where all of the ph
 
 When one clicks the logout button, the edit and delete links vanish from the photo show page.  When one is logged in and tries to access the root, one is redirected to the /home route and is unable to view the splash page.
 
- BEFORE
- AFTER
+Here are the main AuthRoutes routes from the app.jsx file:
+```javascript
+...
+  <div className="app-main">
 
-Feature 2: Photo CRUD
+    <AuthRoute exact path="/" component={OfflineHeaderContainer} />
+    <AuthRoute exact path="/signup" component={OfflineHeaderContainer} />
+    <AuthRoute exact path="/login" component={OfflineHeaderContainer} />
+    <AuthRoute path="/" component={Splash} />
+    <Route exact path="/home" component={Index}/>
+...
+```
+
+As you can see from the figure below, each component consists of a fixed-position header (with auth buttons) and a main content panel.
+
+```javascript
+const Create = () => (
+  <div>
+    <UploadHeaderContainer />
+    <PhotoUploadContainer />
+  </div>
+);
+
+const Edit = () => (
+  <div>
+    <UploadHeaderContainer />
+    <PhotoEditContainer />
+  </div>
+);
+```
+
+
+
+# Feature 2: Album CRUD
 
 ```javascript
 ```
