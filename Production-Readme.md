@@ -2,13 +2,15 @@
 
 # Description
 
-Fliquor is a social  app where users may upload photos to present to other users.  Photos can be sorted by tag, by album, or all of them at once.  Additionally, any user can leave a comment on a photo to voice their opinion on the composition, the subject, or what ever happens to be on their mind at the time.
+Fliquor is a social  app where users may upload photos to present to other users.  
+
+Photos can be sorted by tag, by album, or all of them at once.  Additionally, any user can leave a comment on a photo to voice their opinion on the composition, the subject, or what ever happens to be on their mind at the time.  Photos and albums may be created, edited, or destroyed, while tags and comments may only be created or destroyed.
 
 <link here>
 
 # Technologies Used
 
-The app is built using Ruby on Rails as a backend API with React on the frontend.  Additionally, images are stored on Amazon's s3 service.
+The app is built using Ruby on Rails as a backend API with React on the frontend.  I find the rails API to be a tool that is intuitive and easy to use, while React is both powerful and versatile.  Additionally, images are stored on Amazon's s3 service.
 
 Of the challenges I faced along the way the one that sticks out the most is the styling.   Positioning and wayward padding can some times get in the way if one isn't careful. I overcame this by trial and error, learning how the various elements interacted with each other on the screen through total immersion. For future projects I will use my new knowledge of positioning to great effect:
 *   Everything should be wrapped in a div
@@ -16,9 +18,7 @@ Of the challenges I faced along the way the one that sticks out the most is the 
 *   Use React's event handlers rather than rely solely on css
 *   Do not re-use class names, and keep my stylesheet organized
 
-The communication between the front and back ends could also be rather tricky; whenever I changed a piece of code in one component I often had to change more code elsewhere in order to fix the resulting bugs.  What I found is that one should use the term "payload" in one's, and always make sure to never leave a debugger uncommented.  
-
-
+The communication between the front and back ends could also be rather tricky; whenever I changed a piece of code in one component I often had to change more code elsewhere in order to fix the resulting bugs.  What I found is that one should use the term "payload" in one's reducers, and always make sure to never leave a debugger uncommented.  
 
 
 # Feature 1: User Auth
@@ -95,6 +95,72 @@ const Edit = () => (
 
 
 # Feature 2: Album CRUD
+
+When one hits the Albums heading on the home navigation bar, the albums index pane loads. When loaded, the first <li> to load is always the Create New Album button. This button is a link to the Protected route "albums/create"
+
+![Album Index](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/Screen+Shot+2018-10-19+at+10.28.30+AM.png)
+
+The Album creation page is modeled after the real Flickr.  The left hand component is the form, while the right hand component displays all of the photos which belong to the current user.  I implemented this spread with a selector:
+
+```javascript
+export const getPhotosByUser = (state, userId) => {
+  let result = [];
+  for (let id in state.entities.photos) {
+    if (state.entities.photos[id].user_id === userId){
+      result.push(state.entities.photos[id]);
+    }
+  }
+  return result;
+};
+```
+
+Which I then called in mapStateToProps:
+```javascript
+  const currentUser = state.entities.users[state.session.id];
+  const allPhotos = requestPhotos();
+  const photos = getPhotosByUser(state, currentUser.id);
+```
+
+As you can see in the image below, the "save" button defaults to disabled; this is to prevent the creation of an empty album.
+
+![Empty Album](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/albumcreateblank.png)
+
+I accomplished this with the following code:
+
+```javascript
+  <input type="submit"
+               value="save"
+               className={this.state.selected.length === 0 ? "album-save-disabled" : "album-save-enabled"}>
+  </input>
+```
+
+Upon a click the component checks to see whether an item is selected already,  adjusts the array accordingly, and updates the state thusly:
+
+```javascript
+     toggleSelected(event){
+     event.preventDefault();
+     let id = parseInt(event.currentTarget.id);
+     if (this.selected.includes(id) ){
+        this.selected.splice(this.selected.indexOf(id), 1 );
+      }  else {
+        this.selected.push(id);
+      }
+     this.setState({
+        selected: this.selected
+      });
+   }
+```
+
+Once at least one photo has been selected, the button will turn blue.  Additionally, each photo selected will be surrounded in a warm blue border.  A second click will remove the border.
+
+![Album Ready](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/albumcreateready.png)
+
+Behind the scenes, I am changing the class of every list item based on the current state:
+```javascript
+<li id={photo.id} 
+     className={this.selected.includes(photo.id) ? "album-creation-thumbnail-selected": "album-creation-thumbnail"}
+     onClick={this.toggleSelected}>
+```
 
 ```javascript
 ```
