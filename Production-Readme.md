@@ -1,6 +1,6 @@
 
 
-Description
+# Description
 
 Fliquor is a social  app where users may upload photos to present to other users.  Photos can be sorted by tag, by album, or all of them at once.  Additionally, any user can leave a comment on a photo to voice their opinion on the composition, the subject, or what ever happens to be on their mind at the time.
 
@@ -31,9 +31,29 @@ When one clicks on the link the website reactively displays a signup component b
 
 ![alt text](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/Screen+Shot+2018-10-19+at+8.32.51+AM.png "Signup Component")
 
-Upon signup or logged in, one is redirected to the home page where all of the photos are displayed in a cascade of glorious color.
+
+Upon a successful signup or login, one is redirected to the home page where all of the photos are displayed in a cascade of glorious color.
 
 ![Home Page](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/Index.png)
+
+If any of the fields turn up invalid, the api sends errors back to the front end where they are displayed in a functional component that only shows up if the state has received at least one error.  It implements this by calling the class's renderErrors method, which returns 
+
+![Errors Popup](https://s3-us-west-1.amazonaws.com/fliquor-pro/readme/errors.png)
+
+```javascript
+renderErrors() {
+  if (this.props.errors.session.length > 0) {
+    return (
+        <div className="err-container">
+        <div className="errors-popup" >
+              <h1 className="failure">ERROR</h1>
+              <ul className="errors">
+               {this.props.errors.session.map((error, key) => {
+                 return <li className="error">{error}</li>
+               })}
+```
+
+
 
  While one can click on the Fliquor  logo in order to navigate to the photos index page (/home), there are certain limitations.  When logged out one may not make comments, nor may they upload photos.  Any given photo may only be updated or deleted by its uploader, likewise only the author of any given comment may delete said comment.  
 
