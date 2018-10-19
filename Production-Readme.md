@@ -162,6 +162,15 @@ Behind the scenes, I am changing the class of every list item based on the curre
      onClick={this.toggleSelected}>
 ```
 
+Upon a successful submission (an album may be untitled, and it may be nondescript) one is directed to the Album Show page. 
+
+As you can see, when one is logged in one can see the word "You" in the spot reserved for the creator's name.  Here is the code that made it all possible:
+
+```javascript
+<div className="album-owner">By { this.props.currentUser.id === this.props.album.user.id ? "YOU"  this.props.album.user.username }</div>
+```
+
+To update an album, one only has to click the pen icon in the bottom right-hand corner
 ```javascript
 ```
 
